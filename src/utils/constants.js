@@ -21,6 +21,8 @@ export const ROUTES = {
   FUNCION1:       '/funcion-1',
   FUNCION2:       '/funcion-2',
   FUNCION3:       '/funcion-3',
+  PERMISOS:       '/permisos',
+  MONEDA:         '/moneda'
 }
 
 // ── OAuth providers ───────────────────────────────────────────
@@ -62,4 +64,6 @@ export const NAV_ITEMS = [
   { key: 'funcion1',      label: 'Función 1',      icon: 'Zap',           path: ROUTES.FUNCION1 },
   { key: 'funcion2',      label: 'Función 2',      icon: 'Star',          path: ROUTES.FUNCION2 },
   { key: 'funcion3',      label: 'Función 3',      icon: 'Layers',        path: ROUTES.FUNCION3 },
+  { key: 'permisos', label: 'Permisos',  icon: 'ShieldCheck', path: ROUTES.PERMISOS },
+  { key: 'moneda',   label: 'Moneda',    icon: 'DollarSign',  path: ROUTES.MONEDA   }
 ]

@@ -6,7 +6,7 @@ import { useAuth } from '@/contexts/AuthContext'
 import { NAV_ITEMS, APP_NAME, ROUTES } from '@/utils/constants'
 import {
   Home, LayoutDashboard, Users, Settings, Wrench,
-  Zap, Star, Layers, LogOut
+  Zap, Star, Layers, LogOut, ShieldCheck, DollarSign
 } from 'lucide-react'
 
 const AILogoIcon = () => (
@@ -37,7 +37,7 @@ const AILogoIcon = () => (
   </svg>
 )
 
-const ICON_MAP = { Home, LayoutDashboard, Users, Settings, Wrench, Zap, Star, Layers }
+const ICON_MAP = { Home, LayoutDashboard, Users, Settings, Wrench, Zap, Star, Layers, ShieldCheck, DollarSign }
 
 function NavIcon({ name }) {
   const Icon = ICON_MAP[name]

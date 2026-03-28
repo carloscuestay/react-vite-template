@@ -77,14 +77,8 @@ const AIHeroIllustration = () => (
         <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
       </filter>
     </defs>
-
-    {/* Ambient glow */}
     <ellipse cx="210" cy="160" rx="190" ry="140" fill="url(#hg1)" filter="url(#hblur)"/>
-
-    {/* Outer orbit ring */}
     <ellipse cx="210" cy="160" rx="155" ry="115" fill="none" stroke="#a78bfa" strokeWidth="0.6" strokeDasharray="4 8" opacity="0.3"/>
-
-    {/* Neural connections layer 1 */}
     <g stroke="#818cf8" strokeWidth="1" opacity="0.35" filter="url(#hglow)">
       <line x1="75"  y1="65"  x2="155" y2="110"/>
       <line x1="155" y1="110" x2="210" y2="80"/>
@@ -107,16 +101,12 @@ const AIHeroIllustration = () => (
       <line x1="370" y1="185" x2="270" y2="240"/>
       <line x1="210" y1="160" x2="200" y2="270"/>
     </g>
-
-    {/* Secondary connections */}
     <g stroke="#c4b5fd" strokeWidth="0.7" opacity="0.2">
-      <line x1="75" y1="65" x2="210" y2="160"/>
-      <line x1="345" y1="75" x2="210" y2="160"/>
+      <line x1="75"  y1="65"  x2="210" y2="160"/>
+      <line x1="345" y1="75"  x2="210" y2="160"/>
       <line x1="50"  y1="175" x2="200" y2="270"/>
       <line x1="370" y1="185" x2="200" y2="270"/>
     </g>
-
-    {/* Outer nodes */}
     <circle cx="75"  cy="65"  r="7"   fill="url(#hg2)" opacity="0.85"/>
     <circle cx="210" cy="80"  r="8"   fill="url(#hg2)" opacity="0.9"/>
     <circle cx="345" cy="75"  r="7"   fill="url(#hg2)" opacity="0.85"/>
@@ -129,20 +119,14 @@ const AIHeroIllustration = () => (
     <circle cx="130" cy="235" r="7"   fill="url(#hg2)" opacity="0.85"/>
     <circle cx="270" cy="240" r="7"   fill="url(#hg2)" opacity="0.85"/>
     <circle cx="200" cy="270" r="7"   fill="url(#hg3)" opacity="0.8"/>
-
-    {/* Central node — pulsing rings */}
-    <circle cx="210" cy="160" r="42" fill="#4c1d95" opacity="0.12"/>
-    <circle cx="210" cy="160" r="34" fill="#4c1d95" opacity="0.18"/>
-    <circle cx="210" cy="160" r="22" fill="#1e1b4b" opacity="0.9"/>
-    <circle cx="210" cy="160" r="16" fill="url(#hg2)"/>
-    <circle cx="210" cy="160" r="26" fill="none" stroke="#a78bfa" strokeWidth="1.2" opacity="0.55"/>
-    <circle cx="210" cy="160" r="34" fill="none" stroke="#818cf8" strokeWidth="0.8" opacity="0.35"/>
-    <circle cx="210" cy="160" r="42" fill="none" stroke="#6366f1" strokeWidth="0.5" opacity="0.2"/>
-
-    {/* Central "AI" text */}
+    <circle cx="210" cy="160" r="42"  fill="#4c1d95" opacity="0.12"/>
+    <circle cx="210" cy="160" r="34"  fill="#4c1d95" opacity="0.18"/>
+    <circle cx="210" cy="160" r="22"  fill="#1e1b4b" opacity="0.9"/>
+    <circle cx="210" cy="160" r="16"  fill="url(#hg2)"/>
+    <circle cx="210" cy="160" r="26"  fill="none" stroke="#a78bfa" strokeWidth="1.2" opacity="0.55"/>
+    <circle cx="210" cy="160" r="34"  fill="none" stroke="#818cf8" strokeWidth="0.8" opacity="0.35"/>
+    <circle cx="210" cy="160" r="42"  fill="none" stroke="#6366f1" strokeWidth="0.5" opacity="0.2"/>
     <text x="210" y="165" textAnchor="middle" fontFamily="system-ui, sans-serif" fontWeight="700" fontSize="11" fill="white" opacity="0.95">AI</text>
-
-    {/* Floating mini nodes around center */}
     <circle cx="210" cy="126" r="3.5" fill="#c4b5fd" opacity="0.7"/>
     <circle cx="244" cy="160" r="3.5" fill="#c4b5fd" opacity="0.7"/>
     <circle cx="210" cy="194" r="3.5" fill="#c4b5fd" opacity="0.7"/>
