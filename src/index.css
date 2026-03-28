@@ -8,17 +8,17 @@
 
 @layer base {
   :root {
-    --color-primary:    #2563eb;
-    --color-secondary:  #0ea5e9;
-    --color-accent:     #6366f1;
+    --color-primary:    #6366f1;
+    --color-secondary:  #8b5cf6;
+    --color-accent:     #3b82f6;
     --color-success:    #10b981;
     --color-warning:    #f59e0b;
     --color-danger:     #ef4444;
-    --bg-gradient-from: #f0f9ff;
-    --bg-gradient-to:   #e0f2fe;
-    --glass-bg:         rgba(255, 255, 255, 0.72);
-    --glass-border:     rgba(255, 255, 255, 0.55);
-    --shadow-glass:     0 8px 32px rgba(31, 38, 135, 0.1);
+    --bg-gradient-from: #f5f3ff;
+    --bg-gradient-to:   #ede9fe;
+    --glass-bg:         rgba(255, 255, 255, 0.75);
+    --glass-border:     rgba(255, 255, 255, 0.60);
+    --shadow-glass:     0 8px 32px rgba(99, 102, 241, 0.12);
   }
 
   * {
@@ -34,7 +34,7 @@
 
   body {
     font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
-    background: linear-gradient(135deg, var(--bg-gradient-from) 0%, var(--bg-gradient-to) 100%);
+    background: linear-gradient(135deg, #f5f3ff 0%, #ede9fe 50%, #e0e7ff 100%);
     min-height: 100vh;
     color: #1e293b;
   }
@@ -115,12 +115,14 @@
   }
 
   .bg-mesh {
+    background: linear-gradient(135deg, #f5f3ff 0%, #ede9fe 50%, #e0e7ff 100%);
     background-image:
-      radial-gradient(at 40% 20%, rgba(59,130,246,0.12) 0px, transparent 50%),
-      radial-gradient(at 80% 0%,  rgba(14,165,233,0.10) 0px, transparent 50%),
-      radial-gradient(at 0%  50%, rgba(99,102,241,0.08) 0px, transparent 50%),
-      radial-gradient(at 80% 50%, rgba(16,185,129,0.06) 0px, transparent 50%),
-      radial-gradient(at 0% 100%, rgba(59,130,246,0.10) 0px, transparent 50%);
+      radial-gradient(at 30% 15%, rgba(99,102,241,0.18) 0px, transparent 55%),
+      radial-gradient(at 75% 5%,  rgba(139,92,246,0.14) 0px, transparent 50%),
+      radial-gradient(at 5%  55%, rgba(59,130,246,0.12) 0px, transparent 50%),
+      radial-gradient(at 85% 45%, rgba(167,139,250,0.10) 0px, transparent 50%),
+      radial-gradient(at 10% 95%, rgba(99,102,241,0.14) 0px, transparent 50%),
+      radial-gradient(at 60% 80%, rgba(139,92,246,0.08) 0px, transparent 50%);
   }
 }
 

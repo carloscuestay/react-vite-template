@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <defs>
+    <linearGradient id="g1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#3b82f6"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a78bfa"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="0.8" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background rounded square -->
+  <rect width="32" height="32" rx="7" fill="#0f0c29"/>
+  <rect width="32" height="32" rx="7" fill="url(#g2)" opacity="0.15"/>
+
+  <!-- Neural connections -->
+  <g stroke="#818cf8" stroke-width="0.9" opacity="0.55" filter="url(#glow)">
+    <line x1="8" y1="9"  x2="16" y2="6"/>
+    <line x1="16" y1="6" x2="24" y2="9"/>
+    <line x1="8"  y1="9" x2="16" y2="16"/>
+    <line x1="16" y1="6" x2="16" y2="16"/>
+    <line x1="24" y1="9" x2="16" y2="16"/>
+    <line x1="6"  y1="17" x2="16" y2="16"/>
+    <line x1="26" y1="17" x2="16" y2="16"/>
+    <line x1="16" y1="16" x2="10" y2="26"/>
+    <line x1="16" y1="16" x2="22" y2="26"/>
+    <line x1="6"  y1="17" x2="10" y2="26"/>
+    <line x1="26" y1="17" x2="22" y2="26"/>
+  </g>
+
+  <!-- Outer nodes -->
+  <circle cx="8"  cy="9"  r="2.2" fill="url(#g1)" opacity="0.85"/>
+  <circle cx="16" cy="6"  r="2.2" fill="url(#g1)" opacity="0.85"/>
+  <circle cx="24" cy="9"  r="2.2" fill="url(#g1)" opacity="0.85"/>
+  <circle cx="6"  cy="17" r="2"   fill="url(#g1)" opacity="0.80"/>
+  <circle cx="26" cy="17" r="2"   fill="url(#g1)" opacity="0.80"/>
+  <circle cx="10" cy="26" r="2.2" fill="url(#g1)" opacity="0.85"/>
+  <circle cx="22" cy="26" r="2.2" fill="url(#g1)" opacity="0.85"/>
+
+  <!-- Central glowing node -->
+  <circle cx="16" cy="16" r="4.5" fill="#1e1b4b"/>
+  <circle cx="16" cy="16" r="3.2" fill="url(#g2)"/>
+  <circle cx="16" cy="16" r="5.5" fill="none" stroke="#a78bfa" stroke-width="0.7" opacity="0.5"/>
+</svg>
