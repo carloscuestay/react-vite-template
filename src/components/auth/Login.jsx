@@ -7,6 +7,149 @@ import { useAuth } from '@/contexts/AuthContext'
 import { initiateOAuth } from '@/services/auth.service'
 import { APP_NAME, ROUTES } from '@/utils/constants'
 
+// ── AI Brand Logo ─────────────────────────────────────────────
+const AIBrainLogo = ({ size = 48 }) => (
+  <svg width={size} height={size} viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <defs>
+      <linearGradient id="lg1" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stopColor="#a78bfa"/>
+        <stop offset="100%" stopColor="#6366f1"/>
+      </linearGradient>
+      <linearGradient id="lg2" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stopColor="#c4b5fd"/>
+        <stop offset="100%" stopColor="#818cf8"/>
+      </linearGradient>
+      <filter id="gf">
+        <feGaussianBlur stdDeviation="1.2" result="b"/>
+        <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+      </filter>
+    </defs>
+    <rect width="48" height="48" rx="12" fill="#0f0c29"/>
+    <rect width="48" height="48" rx="12" fill="url(#lg1)" opacity="0.18"/>
+    <g stroke="#818cf8" strokeWidth="1.1" opacity="0.5" filter="url(#gf)">
+      <line x1="12" y1="13" x2="24" y2="9"/>
+      <line x1="24" y1="9"  x2="36" y2="13"/>
+      <line x1="12" y1="13" x2="24" y2="24"/>
+      <line x1="24" y1="9"  x2="24" y2="24"/>
+      <line x1="36" y1="13" x2="24" y2="24"/>
+      <line x1="9"  y1="26" x2="24" y2="24"/>
+      <line x1="39" y1="26" x2="24" y2="24"/>
+      <line x1="24" y1="24" x2="15" y2="38"/>
+      <line x1="24" y1="24" x2="33" y2="38"/>
+      <line x1="9"  y1="26" x2="15" y2="38"/>
+      <line x1="39" y1="26" x2="33" y2="38"/>
+    </g>
+    <circle cx="12" cy="13" r="3"   fill="url(#lg2)" opacity="0.9"/>
+    <circle cx="24" cy="9"  r="3"   fill="url(#lg2)" opacity="0.9"/>
+    <circle cx="36" cy="13" r="3"   fill="url(#lg2)" opacity="0.9"/>
+    <circle cx="9"  cy="26" r="2.8" fill="url(#lg2)" opacity="0.85"/>
+    <circle cx="39" cy="26" r="2.8" fill="url(#lg2)" opacity="0.85"/>
+    <circle cx="15" cy="38" r="3"   fill="url(#lg2)" opacity="0.9"/>
+    <circle cx="33" cy="38" r="3"   fill="url(#lg2)" opacity="0.9"/>
+    <circle cx="24" cy="24" r="6.5" fill="#1e1b4b"/>
+    <circle cx="24" cy="24" r="4.5" fill="url(#lg1)"/>
+    <circle cx="24" cy="24" r="8"   fill="none" stroke="#a78bfa" strokeWidth="0.9" opacity="0.5"/>
+    <circle cx="24" cy="24" r="11"  fill="none" stroke="#6366f1" strokeWidth="0.6" opacity="0.3"/>
+  </svg>
+)
+
+// ── AI Neural Hero Illustration ────────────────────────────────
+const AIHeroIllustration = () => (
+  <svg viewBox="0 0 420 320" className="w-full max-w-lg" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <defs>
+      <radialGradient id="hg1" cx="50%" cy="50%" r="50%">
+        <stop offset="0%"   stopColor="#7c3aed" stopOpacity="0.25"/>
+        <stop offset="100%" stopColor="#6366f1" stopOpacity="0"/>
+      </radialGradient>
+      <linearGradient id="hg2" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%"   stopColor="#a78bfa"/>
+        <stop offset="100%" stopColor="#6366f1"/>
+      </linearGradient>
+      <linearGradient id="hg3" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%"   stopColor="#c4b5fd"/>
+        <stop offset="100%" stopColor="#818cf8"/>
+      </linearGradient>
+      <filter id="hblur">
+        <feGaussianBlur stdDeviation="4"/>
+      </filter>
+      <filter id="hglow">
+        <feGaussianBlur stdDeviation="2" result="b"/>
+        <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+      </filter>
+    </defs>
+
+    {/* Ambient glow */}
+    <ellipse cx="210" cy="160" rx="190" ry="140" fill="url(#hg1)" filter="url(#hblur)"/>
+
+    {/* Outer orbit ring */}
+    <ellipse cx="210" cy="160" rx="155" ry="115" fill="none" stroke="#a78bfa" strokeWidth="0.6" strokeDasharray="4 8" opacity="0.3"/>
+
+    {/* Neural connections layer 1 */}
+    <g stroke="#818cf8" strokeWidth="1" opacity="0.35" filter="url(#hglow)">
+      <line x1="75"  y1="65"  x2="155" y2="110"/>
+      <line x1="155" y1="110" x2="210" y2="80"/>
+      <line x1="210" y1="80"  x2="275" y2="115"/>
+      <line x1="275" y1="115" x2="345" y2="75"/>
+      <line x1="75"  y1="65"  x2="115" y2="165"/>
+      <line x1="115" y1="165" x2="210" y2="160"/>
+      <line x1="155" y1="110" x2="210" y2="160"/>
+      <line x1="210" y1="80"  x2="210" y2="160"/>
+      <line x1="275" y1="115" x2="210" y2="160"/>
+      <line x1="345" y1="75"  x2="310" y2="170"/>
+      <line x1="310" y1="170" x2="210" y2="160"/>
+      <line x1="210" y1="160" x2="130" y2="235"/>
+      <line x1="210" y1="160" x2="270" y2="240"/>
+      <line x1="115" y1="165" x2="130" y2="235"/>
+      <line x1="310" y1="170" x2="270" y2="240"/>
+      <line x1="50"  y1="175" x2="115" y2="165"/>
+      <line x1="50"  y1="175" x2="130" y2="235"/>
+      <line x1="370" y1="185" x2="310" y2="170"/>
+      <line x1="370" y1="185" x2="270" y2="240"/>
+      <line x1="210" y1="160" x2="200" y2="270"/>
+    </g>
+
+    {/* Secondary connections */}
+    <g stroke="#c4b5fd" strokeWidth="0.7" opacity="0.2">
+      <line x1="75" y1="65" x2="210" y2="160"/>
+      <line x1="345" y1="75" x2="210" y2="160"/>
+      <line x1="50"  y1="175" x2="200" y2="270"/>
+      <line x1="370" y1="185" x2="200" y2="270"/>
+    </g>
+
+    {/* Outer nodes */}
+    <circle cx="75"  cy="65"  r="7"   fill="url(#hg2)" opacity="0.85"/>
+    <circle cx="210" cy="80"  r="8"   fill="url(#hg2)" opacity="0.9"/>
+    <circle cx="345" cy="75"  r="7"   fill="url(#hg2)" opacity="0.85"/>
+    <circle cx="50"  cy="175" r="7"   fill="url(#hg3)" opacity="0.8"/>
+    <circle cx="155" cy="110" r="8"   fill="url(#hg2)" opacity="0.88"/>
+    <circle cx="275" cy="115" r="8"   fill="url(#hg2)" opacity="0.88"/>
+    <circle cx="115" cy="165" r="8.5" fill="url(#hg3)" opacity="0.85"/>
+    <circle cx="310" cy="170" r="8.5" fill="url(#hg3)" opacity="0.85"/>
+    <circle cx="370" cy="185" r="7"   fill="url(#hg3)" opacity="0.8"/>
+    <circle cx="130" cy="235" r="7"   fill="url(#hg2)" opacity="0.85"/>
+    <circle cx="270" cy="240" r="7"   fill="url(#hg2)" opacity="0.85"/>
+    <circle cx="200" cy="270" r="7"   fill="url(#hg3)" opacity="0.8"/>
+
+    {/* Central node — pulsing rings */}
+    <circle cx="210" cy="160" r="42" fill="#4c1d95" opacity="0.12"/>
+    <circle cx="210" cy="160" r="34" fill="#4c1d95" opacity="0.18"/>
+    <circle cx="210" cy="160" r="22" fill="#1e1b4b" opacity="0.9"/>
+    <circle cx="210" cy="160" r="16" fill="url(#hg2)"/>
+    <circle cx="210" cy="160" r="26" fill="none" stroke="#a78bfa" strokeWidth="1.2" opacity="0.55"/>
+    <circle cx="210" cy="160" r="34" fill="none" stroke="#818cf8" strokeWidth="0.8" opacity="0.35"/>
+    <circle cx="210" cy="160" r="42" fill="none" stroke="#6366f1" strokeWidth="0.5" opacity="0.2"/>
+
+    {/* Central "AI" text */}
+    <text x="210" y="165" textAnchor="middle" fontFamily="system-ui, sans-serif" fontWeight="700" fontSize="11" fill="white" opacity="0.95">AI</text>
+
+    {/* Floating mini nodes around center */}
+    <circle cx="210" cy="126" r="3.5" fill="#c4b5fd" opacity="0.7"/>
+    <circle cx="244" cy="160" r="3.5" fill="#c4b5fd" opacity="0.7"/>
+    <circle cx="210" cy="194" r="3.5" fill="#c4b5fd" opacity="0.7"/>
+    <circle cx="176" cy="160" r="3.5" fill="#c4b5fd" opacity="0.7"/>
+  </svg>
+)
+
 // SVG inline de logos OAuth
 const GoogleIcon = () => (
   <svg viewBox="0 0 24 24" className="h-5 w-5" aria-hidden="true">
@@ -60,28 +203,31 @@ export default function Login() {
   return (
     <div className="relative flex min-h-screen bg-mesh overflow-hidden">
 
-      {/* ── Watermarks tecnología ────────────────────────────── */}
-      <div className="watermark absolute -top-16 -left-16 text-[22rem] leading-none select-none">&lt;/&gt;</div>
-      <div className="watermark absolute -bottom-20 -right-20 text-[20rem] leading-none select-none">⚛</div>
-      <div className="watermark absolute top-1/2 left-1/3 text-[14rem] leading-none select-none">λ</div>
+      {/* ── Watermarks IA ────────────────────────────────────── */}
+      <div className="watermark absolute -top-10 -left-10 text-[18rem] leading-none select-none font-bold">∇</div>
+      <div className="watermark absolute -bottom-16 -right-16 text-[16rem] leading-none select-none font-bold">∑</div>
+      <div className="watermark absolute top-1/2 left-1/3 text-[12rem] leading-none select-none font-bold">AI</div>
 
       {/* ── Panel izquierdo decorativo ───────────────────────── */}
       <div className="hidden lg:flex lg:w-1/2 flex-col items-center justify-center p-16 relative">
         <div className="max-w-md text-center animate-fade-in">
-          <div className="mb-8 inline-flex rounded-2xl bg-primary-600/10 p-6">
-            <span className="text-6xl">⚛️</span>
+
+          {/* AI Hero Illustration */}
+          <div className="mb-6 animate-float">
+            <AIHeroIllustration />
           </div>
+
           <h1 className="text-5xl font-bold text-gradient mb-4 font-display">
             {APP_NAME}
           </h1>
           <p className="text-lg text-slate-500 leading-relaxed">
-            Plataforma frontend moderna con React + Vite.<br/>
+            Plataforma de inteligencia artificial con React + Vite.<br/>
             Seguridad OAuth 2.0, diseño responsivo y lista para escalar.
           </p>
 
           {/* Badges */}
           <div className="mt-10 flex flex-wrap gap-2 justify-center">
-            {['React 18', 'Vite 5', 'Tailwind CSS', 'OAuth 2.0', 'JWT'].map(b => (
+            {['React 18', 'Vite 5', 'AI Ready', 'OAuth 2.0', 'JWT'].map(b => (
               <span key={b} className="glass-card px-3 py-1 text-xs font-semibold text-primary-700 rounded-full">
                 {b}
               </span>
@@ -96,8 +242,8 @@ export default function Login() {
 
           {/* Header */}
           <div className="mb-8 text-center">
-            <div className="mb-3 inline-flex rounded-xl bg-primary-100 p-3">
-              <span className="text-3xl">🔐</span>
+            <div className="mb-3 inline-flex justify-center">
+              <AIBrainLogo size={56} />
             </div>
             <h2 className="text-2xl font-bold text-slate-800">Iniciar sesión</h2>
             <p className="mt-1 text-sm text-slate-500">Accede a tu cuenta</p>

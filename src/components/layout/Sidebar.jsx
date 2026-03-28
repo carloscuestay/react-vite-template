@@ -9,6 +9,34 @@ import {
   Zap, Star, Layers, LogOut
 } from 'lucide-react'
 
+const AILogoIcon = () => (
+  <svg width="26" height="26" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <defs>
+      <linearGradient id="slg" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stopColor="#a78bfa"/>
+        <stop offset="100%" stopColor="#6366f1"/>
+      </linearGradient>
+    </defs>
+    <rect width="48" height="48" rx="12" fill="#0f0c29"/>
+    <g stroke="#818cf8" strokeWidth="1.1" opacity="0.55">
+      <line x1="12" y1="13" x2="24" y2="9"/><line x1="24" y1="9" x2="36" y2="13"/>
+      <line x1="12" y1="13" x2="24" y2="24"/><line x1="24" y1="9" x2="24" y2="24"/>
+      <line x1="36" y1="13" x2="24" y2="24"/><line x1="9" y1="26" x2="24" y2="24"/>
+      <line x1="39" y1="26" x2="24" y2="24"/><line x1="24" y1="24" x2="15" y2="38"/>
+      <line x1="24" y1="24" x2="33" y2="38"/>
+    </g>
+    <circle cx="12" cy="13" r="3" fill="url(#slg)" opacity="0.9"/>
+    <circle cx="24" cy="9"  r="3" fill="url(#slg)" opacity="0.9"/>
+    <circle cx="36" cy="13" r="3" fill="url(#slg)" opacity="0.9"/>
+    <circle cx="9"  cy="26" r="2.8" fill="url(#slg)" opacity="0.85"/>
+    <circle cx="39" cy="26" r="2.8" fill="url(#slg)" opacity="0.85"/>
+    <circle cx="15" cy="38" r="3" fill="url(#slg)" opacity="0.9"/>
+    <circle cx="33" cy="38" r="3" fill="url(#slg)" opacity="0.9"/>
+    <circle cx="24" cy="24" r="6.5" fill="#1e1b4b"/>
+    <circle cx="24" cy="24" r="4.5" fill="url(#slg)"/>
+  </svg>
+)
+
 const ICON_MAP = { Home, LayoutDashboard, Users, Settings, Wrench, Zap, Star, Layers }
 
 function NavIcon({ name }) {
@@ -49,7 +77,7 @@ export default function Sidebar({ open, onClose }) {
       >
         {/* Logo en sidebar */}
         <div className="flex h-16 items-center gap-3 border-b border-white/60 px-5">
-          <span className="text-2xl">⚛️</span>
+          <AILogoIcon />
           <span className="font-display font-bold text-primary-700 text-base">{APP_NAME}</span>
         </div>
 
