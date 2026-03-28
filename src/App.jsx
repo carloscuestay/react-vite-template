@@ -1,0 +1,16 @@
+// ============================================================
+//  APP.JSX – Raíz de la aplicación
+// ============================================================
+import { BrowserRouter } from 'react-router-dom'
+import { AuthProvider } from '@/contexts/AuthContext'
+import AppRouter from '@/router/AppRouter'
+
+export default function App() {
+  return (
+    <BrowserRouter>
+      <AuthProvider>
+        <AppRouter />
+      </AuthProvider>
+    </BrowserRouter>
+  )
+}
